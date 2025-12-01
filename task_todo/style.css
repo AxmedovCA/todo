@@ -1,0 +1,53 @@
+body {
+    background: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+ 
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    width: 450px;
+}
+
+#taskInput {
+    width: 75%;
+    padding: 10px;
+}
+
+#addBtn {
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    background: blue;
+}
+
+.task {
+    background: grey;
+    padding: 12px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.delete {
+    background: blue;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    cursor: pointer;
+    
+}
+
+.delete:hover {
+    background: #10168a;
+}
